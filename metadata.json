@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Hora do Remédio",
+  "description": "Smart medication tracker with offline sync, multi-profile management, and refill alerts to ensure seamless treatment and health adherence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
